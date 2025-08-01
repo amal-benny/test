@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 15 15 15; /* #0F0F0F */
+    --foreground: 245 245 245; /* #F5F5F5 */
+    --card: 26 26 26; /* #1A1A1A */
+    --card-foreground: 245 245 245;
+    --popover: 26 26 26;
+    --popover-foreground: 245 245 245;
+    --primary: 201 179 126; /* #C9B37E */
+    --primary-foreground: 17 17 17;
+    --secondary: 39 39 42;
+    --secondary-foreground: 245 245 245;
+    --muted: 39 39 42;
+    --muted-foreground: 161 161 170;
+    --accent: 39 39 42;
+    --accent-foreground: 245 245 245;
+    --destructive: 239 68 68;
+    --destructive-foreground: 245 245 245;
+    --border: 39 39 42;
+    --input: 39 39 42;
+    --ring: 201 179 126;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .luxury-gradient {
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+  }
+
+  .gold-gradient {
+    background: linear-gradient(135deg, #c9b37e 0%, #d4c48a 100%);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #c9b37e 0%, #d4c48a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-border {
+    border: 1px solid #c9b37e;
+    box-shadow: 0 0 20px rgba(201, 179, 126, 0.3);
+  }
+
+  .hover-glow:hover {
+    box-shadow: 0 0 30px rgba(201, 179, 126, 0.6);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9b37e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4c48a;
+}
